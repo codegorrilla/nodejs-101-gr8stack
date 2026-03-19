@@ -1,0 +1,1 @@
+ While %c is also a format specifier for a single char data type in the C language's printf() function, its function in JavaScript is completely different. JavaScript borrows much of its syntax from C, but they are very different languages with distinct features.
